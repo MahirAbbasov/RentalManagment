@@ -1,0 +1,22 @@
+# .NET / Visual Studio
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.sln.docstates
+*.userprefs
+TestResults/
+
+# Rider
+.idea/
+*.DotSettings.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+appsettings.Production.json
+appsettings.Local.json
+*.pfx
